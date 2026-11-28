@@ -82,6 +82,7 @@
 | [3904-smallest-stable-index-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,6 +125,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -329,6 +331,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -482,6 +485,7 @@
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3620-network-recovery-pathways/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
