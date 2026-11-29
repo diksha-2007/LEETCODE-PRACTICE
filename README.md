@@ -85,6 +85,7 @@
 | [3903-smallest-stable-index-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Two Pointers
