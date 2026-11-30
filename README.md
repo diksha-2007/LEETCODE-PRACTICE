@@ -24,6 +24,7 @@
 | [0912-sort-an-array](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0912-sort-an-array/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1470-shuffle-the-array](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1470-shuffle-the-array/) | Easy |
@@ -151,6 +152,7 @@
 | [0013-roman-to-integer](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0013-roman-to-integer/) | Easy |
 | [0169-majority-element](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -594,6 +596,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
