@@ -63,6 +63,7 @@
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -207,6 +208,7 @@
 | [2573-find-the-string-with-lcp](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -289,6 +291,7 @@
 | [2485-find-the-pivot-integer](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3304-find-the-k-th-character-in-string-game-i/) | Easy |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3360-stone-removal-game](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -353,6 +356,7 @@
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1201-ugly-number-iii/) | Medium |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3411-maximum-subarray-with-equal-products](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -686,10 +690,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1201-ugly-number-iii/) | Medium |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1201-ugly-number-iii/) | Medium |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
