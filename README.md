@@ -80,6 +80,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3483-unique-3-digit-even-numbers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3488-closest-equal-element-queries](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3488-closest-equal-element-queries/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
@@ -249,6 +250,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
@@ -484,6 +486,7 @@
 | [2485-find-the-pivot-integer](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2485-find-the-pivot-integer/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3699-number-of-zigzag-arrays-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3699-number-of-zigzag-arrays-i/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
@@ -824,4 +827,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1401-circle-and-rectangle-overlapping](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
