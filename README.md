@@ -108,6 +108,7 @@
 | [3838-weighted-word-mapping](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3876-construct-uniform-parity-array-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -583,6 +584,7 @@
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
