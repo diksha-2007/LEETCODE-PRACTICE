@@ -206,6 +206,7 @@
 | [1386-cinema-seat-allocation](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -245,6 +246,7 @@
 | [1872-stone-game-viii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1872-stone-game-viii/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2573-find-the-string-with-lcp/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -292,6 +294,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2409-count-days-spent-together/) | Easy |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
