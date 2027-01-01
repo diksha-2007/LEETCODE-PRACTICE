@@ -402,6 +402,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0704-binary-search/) | Easy |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0793-preimage-size-of-factorial-zeroes-function/) | Hard |
 | [1201-ugly-number-iii](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/1201-ugly-number-iii/) | Medium |
@@ -871,4 +872,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/diksha-2007/LEETCODE-PRACTICE/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
